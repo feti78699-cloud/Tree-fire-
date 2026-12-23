@@ -1,0 +1,6 @@
+{
+  "name": "Bermuda Drop",
+  "description": "Fast-paced 3D tactical island battle royale shooter with weapon loadouts, gloo walls, headshots, airdrops, and a shrinking safe zone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
